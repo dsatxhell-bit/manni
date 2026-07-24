@@ -1,0 +1,1 @@
+import{Container}from'@/components/ui';import{AuthForm}from'@/components/auth-form';export default function Page(){return <Container className="py-14"><h1 className="display text-6xl font-bold uppercase">Create account</h1><AuthForm mode="signup"/></Container>}

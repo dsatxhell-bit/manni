@@ -1,0 +1,4 @@
+import './globals.css'; import {Archivo_Narrow,Inter,IBM_Plex_Mono} from 'next/font/google'; import {Header} from '@/components/header'; import {Footer} from '@/components/footer'; import {AnalyticsTracker} from '@/components/analytics-tracker'; import {Suspense} from 'react';
+const display=Archivo_Narrow({subsets:['latin'],variable:'--font-archivo'});const inter=Inter({subsets:['latin'],variable:'--font-inter'});const mono=IBM_Plex_Mono({weight:['400','600'],subsets:['latin'],variable:'--font-mono'});
+export const metadata={title:'Manifest — Dropshipping research with honest margin math',description:'Vetted weekly product picks, supplier intelligence, tariffs, and real margin math.'};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="en" className={`${display.variable} ${inter.variable} ${mono.variable}`}><body><Suspense fallback={null}><AnalyticsTracker/></Suspense><Header/><main>{children}</main><Footer/></body></html>}
